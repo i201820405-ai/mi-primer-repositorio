@@ -1,0 +1,108 @@
+Pendientes
+Cercado y velarde estan haciendo pruebas
+
+Actualizar fotos de nodos 
+
+Verificar cortes programados
+
+
+5. Crear un Repositorio Local
+
+Ahora vamos a trabajar en tu máquina local.
+
+Abre la terminal.
+
+Navega a la carpeta donde deseas crear el proyecto. Por ejemplo:
+
+cd /ruta/a/tu/carpeta
+
+
+Una vez en la carpeta, inicializa un repositorio local con el siguiente comando:
+
+git init
+
+6. Conectar tu Repositorio Local con GitHub
+
+Para poder subir tus archivos al repositorio de GitHub, necesitamos vincular tu repositorio local con el de GitHub.
+
+Copia la URL de tu repositorio en GitHub. Será algo así:
+
+https://github.com/tuusuario/mi-primer-repositorio.git
+
+
+En la terminal, conecta tu repositorio local con GitHub:
+
+git remote add origin https://github.com/tuusuario/mi-primer-repositorio.git
+
+7. Primer Commit y Subir Archivos a GitHub
+
+Ya estamos listos para hacer nuestro primer commit y subir los archivos a GitHub.
+
+Crea un archivo dentro de tu repositorio local. Por ejemplo, crea un archivo README.md:
+
+echo "# Mi primer repositorio" > README.md
+
+
+Agrega el archivo al área de preparación para el commit:
+
+git add README.md
+
+
+O si quieres agregar todos los archivos modificados:
+
+git add .
+
+
+Haz el primer commit con un mensaje:
+
+git commit -m "Primer commit: Agregar README.md"
+
+
+Ahora, subimos estos cambios al repositorio de GitHub con:
+
+git push -u origin main
+
+8. Verifica en GitHub
+
+Ve a tu repositorio en GitHub y actualiza la página. Verás que el archivo README.md que creaste ya está en línea.
+
+Resumen
+
+Hasta ahora, hemos cubierto:
+
+La instalación de Git.
+
+La configuración inicial de Git con tu nombre y correo.
+
+La creación de una cuenta en GitHub.
+
+La creación de un repositorio local y su vinculación con GitHub.
+
+El primer commit y cómo subir tus archivos a GitHub.
+
+Si tienes dudas o necesitas ayuda con cualquier paso, ¡avísame! Estaré encantado de ayudarte.
+
+///////////////////////////////////////////
+
+PENDIENTES CONSTANTES QUE YA SE INFORMARON
+
+Se envio correo a Fred Ramirez para la deteccion de mas sensores en PRTG darle seguimiento 
+
+UPS Velarde y Cercado: ya se le informó a Jhon Francisco sobre el tema. Hay que reforzar la comunicación con él y confirmar si ya se gestionó algo.
+
+
+aberoia en ek sectr
+
+dalla del alimntador 
+
+Ventanilla secundario (Observium): el UPS sigue en pausa por problemas con Observium. Se notificó al grupo NOC Infra, toca darle seguimiento hasta que se resuelva.
+
+Sensor de temperatura – Javier Prado: sigue sin gestión. Se comunicó al grupo NOC Infra, hay que verificar si ya tomaron alguna acción.
+
+Cámara UPS – Esperanza: sin avance hasta ahora. Confirmar si desde Infra ya asignaron a alguien.
+
+Cortes programados: hay que publicar los cortes en el grupal, agendar y avisar también en los grupales internos donde estén los propietarios.
+
+RU en Excel: se necesita en power BI que muestre cuántos RU están disponibles y cuántos ocupados. Brindar una fórmula o solución, hay que validar que funcione.
+
+Nodo el Tambo no carga para poder ingresar
